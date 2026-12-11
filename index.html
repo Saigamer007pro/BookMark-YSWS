@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bookmark It</title>
+  <link rel="icon" href="images/logo.svg">
+
+  <!-- fonts from the guide -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito+Sans:wght@400;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- top bar -->
+  <nav class="navbar">
+    <a href="#home" class="nav-logo">
+      <img src="images/logo.svg" alt="">
+      Bookmark It
+    </a>
+    <div class="nav-links">
+      <a href="#make">Make it</a>
+      <a href="#workshop">Workshop</a>
+      <a href="#submit" class="nav-button">Submit</a>
+    </div>
+  </nav>
+
+  <!-- ========== HERO ========== -->
+  <section id="home" class="hero">
+
+    <!-- ribbons hanging from the top -->
+    <div class="ribbon red" style="left: 20%; height: 110px;"></div>
+    <div class="ribbon yellow" style="left: 24%; height: 80px;"></div>
+    <div class="ribbon green" style="left: 28%; height: 100px;"></div>
+    <div class="ribbon blue" style="right: 38%; height: 85px;"></div>
+    <div class="ribbon purple" style="right: 34%; height: 115px;"></div>
+    <div class="ribbon red" style="right: 30%; height: 75px;"></div>
+
+    <!-- sparkles -->
+    <span class="sparkle green big" style="top: 22%; left: 20%;">✦</span>
+    <span class="sparkle red" style="top: 30%; left: 5%;">✦</span>
+    <span class="sparkle blue" style="top: 12%; left: 30%;">✦</span>
+    <span class="sparkle green big" style="top: 20%; right: 22%;">✦</span>
+    <span class="sparkle yellow" style="top: 24%; right: 18%;">✦</span>
+    <span class="sparkle green" style="top: 40%; right: 6%;">✦</span>
+    <span class="sparkle green big" style="bottom: 28%; right: 25%;">✦</span>
+    <span class="sparkle green" style="bottom: 30%; left: 24%;">✦</span>
+
+    <!-- smiley bookmarks on the sides -->
+    <img src="images/bookmark-green.svg" alt="" class="side-bookmark left-side">
+    <img src="images/bookmark-blue.svg" alt="" class="side-bookmark right-side">
+
+    <div class="hero-content">
+      <p class="small-title">Bookmark</p>
+      <img src="images/logo.svg" alt="Bookmark It logo" class="big-logo">
+      <h1>bookmark it!</h1>
+      <p class="tagline">Design your own bookmark. We ship it to you.</p>
+      <a href="#make" class="button">Start making</a>
+    </div>
+
+    <!-- row of book spines, filled in by script.js -->
+    <div class="books" id="books"></div>
+  </section>
+
+  <!-- ========== MAKE IT ========== -->
+  <section id="make" class="section">
+    <span class="pill">You ship, we ship</span>
+    <h2>Make it</h2>
+    <p class="section-intro">
+      Design a bookmark in CAD and make it whatever you want. A ruler, a
+      honeycomb with hexagon holes, a cat, an F1 car, your name. If you can
+      sketch it flat, it can be a bookmark!
+    </p>
+
+    <!-- the rules, styled like the "Ship it" slide -->
+    <div class="rules">
+      <div class="rule-card">
+        <div class="rule-icon">📏</div>
+        <h3>Size</h3>
+        <p>150 × 35 × 1.2 mm at most.</p>
+      </div>
+      <div class="rule-card">
+        <div class="rule-icon">💻</div>
+        <h3>Tools</h3>
+        <p>Any CAD is fine. Onshape is preferred.</p>
+      </div>
+      <div class="rule-card">
+        <div class="rule-icon">🏫</div>
+        <h3>Clubs</h3>
+        <p>Up to 2 bookmarks per person.</p>
+      </div>
+      <div class="rule-card">
+        <div class="rule-icon">🙋</div>
+        <h3>Individuals</h3>
+        <p>2 bookmarks required.</p>
+      </div>
+      <div class="rule-card">
+        <div class="rule-icon">⏱️</div>
+        <h3>Time tracking</h3>
+        <p>Not required. Just design and ship.</p>
+      </div>
+    </div>
+
+    <!-- guide button -->
+    <div class="guide-box">
+      <img src="images/bookmark-purple.svg" alt="" class="guide-bookmark">
+      <div>
+        <h3>New to Onshape?</h3>
+        <p>Our beginner's guide takes you from a blank document to a printed bookmark in 6 steps.</p>
+        <a href="bookmark-it-guide.pptx" class="button" download>See guide now</a>
+      </div>
+    </div>
+
+    <h3 class="sub-heading">Four rules before you draw</h3>
+    <div class="tips">
+      <div class="tip red-edge">
+        <h4>Keep it flat</h4>
+        <p>One face on the print bed means no supports.</p>
+      </div>
+      <div class="tip green-edge">
+        <h4>Keep it thin</h4>
+        <p>1.2 mm slides between pages without bulging the book.</p>
+      </div>
+      <div class="tip blue-edge">
+        <h4>Keep necks wide</h4>
+        <p>Anything narrower than 2 mm is likely to snap.</p>
+      </div>
+      <div class="tip purple-edge">
+        <h4>Keep a long tail</h4>
+        <p>Leave a plain strip to sit inside the book. The fun part pokes out the top.</p>
+      </div>
+    </div>
+
+    <h3 class="sub-heading">How it works</h3>
+    <div class="tips">
+      <div class="tip yellow-edge">
+        <span class="pill">Step 1</span>
+        <h4>Design it</h4>
+        <p>Make your bookmark in Onshape or any CAD program you like.</p>
+      </div>
+      <div class="tip yellow-edge">
+        <span class="pill">Step 2</span>
+        <h4>Submit it</h4>
+        <p>Send a STEP file and a screenshot of each design through the form below.</p>
+      </div>
+      <div class="tip yellow-edge">
+        <span class="pill">Step 3</span>
+        <h4>Print it yourself</h4>
+        <p>Got a 3D printer? Print it at home. There are no filament grants though.</p>
+      </div>
+      <div class="tip yellow-edge">
+        <span class="pill">Step 3 (or)</span>
+        <h4>We ship it</h4>
+        <p>No printer? Ask Hack Club to print it and ship it to your house.</p>
+      </div>
+    </div>
+
+    <!-- submit -->
+    <div id="submit" class="submit-box">
+      <h3>Ready to ship it?</h3>
+      <p>Send us your STEP files and screenshots.</p>
+      <a href="#" class="button">Submit your bookmark</a>
+    </div>
+  </section>
+
+  <!-- ========== WORKSHOP ========== -->
+  <section id="workshop" class="section workshop">
+    <img src="images/bookmark-green.svg" alt="" class="workshop-bookmark">
+    <h2>Run a workshop</h2>
+    <p class="section-intro">
+      Hey club leader! Ever wanted to run a Bookmark It workshop in your club?
+      It's pretty easy.
+    </p>
+
+    <div class="tips">
+      <div class="tip green-edge">
+        <span class="pill">Step 1</span>
+        <h4>Do it yourself first</h4>
+        <p>You must have completed the Bookmark It workshop yourself.</p>
+      </div>
+      <div class="tip blue-edge">
+        <span class="pill">Step 2</span>
+        <h4>Apply</h4>
+        <p>Apply through the workshop area on Hack Club's platform.</p>
+      </div>
+      <div class="tip purple-edge">
+        <span class="pill">Step 3</span>
+        <h4>Follow the steps</h4>
+        <p>Follow the steps there, then run it with your club. That's it!</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="books" id="footer-books"></div>
+    <div class="footer-content">
+      <img src="images/logo.svg" alt="" class="footer-logo">
+      <p class="footer-big">Made by teens, for teens, at Hack Club.</p>
+      <p>18 and under only.</p>
+      <a href="https://github.com/Saigamer007pro/BookMark-YSWS" class="button">Check our GitHub</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
