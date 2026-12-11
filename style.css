@@ -96,6 +96,12 @@ h3 {
   line-height: 1;
 }
 
+.credit {
+  margin: 0 0 10px;
+  font-size: 13px;
+  opacity: 0.8;
+}
+
 .logo {
   width: 170px;
   margin: 10px 0;
