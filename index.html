@@ -19,13 +19,20 @@
     <img src="https://assets.hackclub.com/flag-orpheus-top.svg" alt="Hack Club">
   </a>
 
-  <nav class="nav">
-    <a href="#make">Make it</a>
-    <a href="#print">Print it</a>
-    <a href="#workshop">Workshop</a>
+  <nav class="shelf">
+    <a href="#make" class="spine red tall">Make it</a>
+    <a href="#guide" class="spine blue">Guide</a>
+    <a href="#print" class="spine green tall">Print it</a>
+    <a href="#workshop" class="spine purple">Workshop</a>
   </nav>
 
-  
+  <nav class="ribbon-menu">
+    <a href="#make" class="yellow">Make</a>
+    <a href="#guide" class="blue">Guide</a>
+    <a href="#print" class="green">Print</a>
+    <a href="#workshop" class="red">Workshop</a>
+  </nav>
+
   <header class="hero">
     <p class="credit">Currently run by Saikrish &amp; Aditya, sponsored by Jared</p>
     <p class="credit">Inspiration of website format: <a href="https://bakebuild.hackclub.com/">BakeBuild</a></p>
@@ -41,86 +48,100 @@
 
   <div class="belt"></div>
 
-  <section id="make" class="make">
-    <h2 class="title">Make it!</h2>
-    <p class="intro">
-      Design a bookmark in CAD. A ruler, a honeycomb with hexagon holes, a cat,
-      a rocket, your name... if you can sketch it flat, it can be a bookmark.
-    </p>
+  <main class="book">
 
-    <div class="grid">
-      <div class="card">
-        <img src="images/size.svg" alt="">
-        <p>Maximum 150 x 35 x 1.2 mm</p>
-      </div>
-      <div class="card">
-        <img src="images/cad.svg" alt="">
-        <p>Any CAD software works, but Onshape is preferred!</p>
-      </div>
-      <div class="card">
-        <img src="images/clubs.svg" alt="">
-        <p>Clubs: up to 2 bookmarks per person</p>
-      </div>
-      <div class="card">
-        <img src="images/solo.svg" alt="">
-        <p>Individuals: 2 bookmarks REQUIRED</p>
-      </div>
-      <div class="card">
-        <img src="images/notime.svg" alt="">
-        <p>Time tracking not required!</p>
-      </div>
-      <div class="card">
-        <img src="images/arrows.svg" alt="">
-        <p>New to Onshape? Check out the guide below</p>
-      </div>
-    </div>
-
-    <!-- the guide slides -->
-    <h3 class="guide-title">The guide</h3>
-    <div class="guide">
-      <iframe src="https://docs.google.com/presentation/d/e/2PACX-1vRMi0Bq0dLG2bZq6sO2D44GgvW06sXP-hyLNc2xnnwC2pn7XavxCikELbN9I5fqy_tTGZh3olSaID_E/pubembed?start=true&loop=false&delayms=60000" frameborder="0" width="960" height="569" allowfullscreen="true"></iframe>
-    </div>
-  </section>
-
-
-  <section id="print" class="print">
-    <h2 class="title">Print it!</h2>
-
-    <div class="two-ways">
-      <div class="way">
-        <img src="images/printer.svg" alt="">
-        <h3>Print it yourself</h3>
-        <p>Got a 3D printer? Print your bookmark at home. (No filament grants tho!)</p>
-      </div>
-      <div class="way">
-        <img src="images/ship.svg" alt="">
-        <h3>We ship it</h3>
-        <p>No printer? Ask Hack Club HQ to print it and ship it to your house.</p>
-      </div>
-    </div>
-
-    <p class="send">Send a STEP file and a screenshot of each design.</p>
-    <div class="buttons">
-      <a href="#" class="btn">Submit your project here</a>
-    </div>
-  </section>
-
-  <section id="workshop" class="workshop">
-    <h2 class="title">Run a workshop!</h2>
-    <img src="images/workshop.svg" alt="" class="workshop-pic">
-
-    <div class="workshop-text">
-      <h3>Hey club leader!</h3>
-      <p>
-        Ever wanted to run a Bookmark It workshop in your club? It's pretty easy.
+    <section id="make" class="page">
+      <h2 class="title">Make it!</h2>
+      <p class="intro">
+        Design a bookmark in CAD. A ruler, a honeycomb with hexagon holes, a cat,
+        a rocket, your name... if you can sketch it flat, it can be a bookmark.
       </p>
-      <ol>
-        <li>You must have completed the Bookmark It workshop yourself.</li>
-        <li>Apply through the workshop area on Hack Club's platform.</li>
-        <li>Follow the steps there, and that's it!</li>
-      </ol>
-    </div>
-  </section>
+
+      <div class="bookmarks">
+        <div class="bookmark red">
+          <span class="hole"></span>
+          <img src="images/size.svg" alt="">
+          <p>Maximum 150 x 35 x 1.2 mm</p>
+        </div>
+        <div class="bookmark blue">
+          <span class="hole"></span>
+          <img src="images/cad.svg" alt="">
+          <p>Any CAD works, but Onshape is preferred!</p>
+        </div>
+        <div class="bookmark purple">
+          <span class="hole"></span>
+          <img src="images/clubs.svg" alt="">
+          <p>Clubs: up to 2 per person</p>
+        </div>
+        <div class="bookmark green">
+          <span class="hole"></span>
+          <img src="images/solo.svg" alt="">
+          <p>Individuals: 2 REQUIRED</p>
+        </div>
+        <div class="bookmark yellow">
+          <span class="hole"></span>
+          <img src="images/notime.svg" alt="">
+          <p>Time tracking not required!</p>
+        </div>
+        <div class="bookmark red">
+          <span class="hole"></span>
+          <img src="images/arrows.svg" alt="">
+          <p>New to Onshape? Read the guide</p>
+        </div>
+      </div>
+
+      <p class="page-num">1</p>
+    </section>
+
+    <section id="guide" class="page">
+      <h2 class="title">The guide</h2>
+      <p class="intro">Go from a blank Onshape document to a printed bookmark in 6 steps.</p>
+      <div class="guide">
+        <iframe src="https://docs.google.com/presentation/d/e/2PACX-1vRMi0Bq0dLG2bZq6sO2D44GgvW06sXP-hyLNc2xnnwC2pn7XavxCikELbN9I5fqy_tTGZh3olSaID_E/pubembed?start=true&loop=false&delayms=60000" frameborder="0" width="960" height="569" allowfullscreen="true"></iframe>
+      </div>
+      <p class="page-num">2</p>
+    </section>
+
+    <section id="print" class="page">
+      <h2 class="title">Print it!</h2>
+
+      <div class="two-ways">
+        <div class="way">
+          <img src="images/printer.svg" alt="">
+          <h3>Print it yourself</h3>
+          <p>Got a 3D printer? Print your bookmark at home. (No filament grants tho!)</p>
+        </div>
+        <div class="way">
+          <img src="images/ship.svg" alt="">
+          <h3>We ship it</h3>
+          <p>No printer? Ask Hack Club HQ to print it and ship it to your house.</p>
+        </div>
+      </div>
+
+      <p class="send">Send a STEP file and a screenshot of each design.</p>
+      <div class="buttons">
+        <a href="#" class="btn btn-dark">Submit your project here</a>
+      </div>
+      <p class="page-num">3</p>
+    </section>
+
+    <section id="workshop" class="page">
+      <h2 class="title">Run a workshop!</h2>
+      <img src="images/workshop.svg" alt="" class="workshop-pic">
+
+      <div class="workshop-text">
+        <h3>Hey club leader!</h3>
+        <p>Ever wanted to run a Bookmark It workshop in your club? It's pretty easy.</p>
+        <ol>
+          <li>You must have completed the Bookmark It workshop yourself.</li>
+          <li>Apply through the workshop area on Hack Club's platform.</li>
+          <li>Follow the steps there, and that's it!</li>
+        </ol>
+      </div>
+      <p class="page-num">4</p>
+    </section>
+
+  </main>
 
   <footer class="footer">
     <p>
