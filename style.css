@@ -25,7 +25,7 @@ a {
 .title {
   font-family: "Luckiest Guy", cursive;
   font-weight: normal;
-  font-size: 80px;
+  font-size: 96px;
   letter-spacing: 3px;
   margin: 0;
   color: white;
@@ -37,12 +37,6 @@ h3 {
   font-size: 28px;
   margin: 10px 0 5px;
 }
-
-.red { background: #FF6B6B; }
-.yellow { background: #FFD23F; }
-.green { background: #3DDC97; }
-.blue { background: #4CC9F0; }
-.purple { background: #C77DFF; }
 
 .buttons {
   margin-top: 25px;
@@ -69,16 +63,6 @@ h3 {
   border-style: dashed;
 }
 
-.btn-dark {
-  color: #1E1B4B;
-  border-color: #1E1B4B;
-}
-
-.btn-dark:hover {
-  background: #1E1B4B;
-  color: #FFF9EC;
-}
-
 .flag img {
   position: absolute;
   top: 0;
@@ -86,77 +70,36 @@ h3 {
   width: 170px;
 }
 
-.shelf {
+.nav {
   position: absolute;
-  top: 0;
-  right: 30px;
-  display: flex;
-  align-items: flex-end;
-  gap: 4px;
-  padding: 0 10px;
-  border-bottom: 8px solid #1E1B4B;
+  top: 15px;
+  right: 20px;
 }
 
-.spine {
-  width: 42px;
-  height: 110px;
-  padding-top: 10px;
-  writing-mode: vertical-rl;
-  text-align: center;
+.nav a {
+  margin-left: 8px;
+  padding: 6px 12px;
+  background: #1E1B4B;
   font-weight: 600;
-  color: #1E1B4B;
   text-decoration: none;
-  border: 3px solid #1E1B4B;
-  border-bottom: none;
-  border-radius: 5px 5px 0 0;
-}
-
-.spine.tall {
-  height: 130px;
-}
-
-.spine:hover {
-  transform: translateY(-8px);
-}
-
-.ribbon-menu {
-  position: fixed;
-  top: 35%;
-  right: 0;
-  z-index: 10;
-}
-
-.ribbon-menu a {
-  display: block;
-  margin-bottom: 6px;
-  padding: 8px 14px 8px 28px;
-  font-weight: 600;
-  color: #1E1B4B;
-  text-decoration: none;
-  clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%, 14px 50%);
-}
-
-.ribbon-menu a:hover {
-  padding-right: 24px;
 }
 
 .hero {
   min-height: 100vh;
-  padding: 150px 20px 50px;
+  padding: 80px 20px 50px;
   text-align: center;
   background: #7C6FE0 url("images/hero-bg.svg") center / cover no-repeat;
-}
-
-.credit {
-  margin: 0 0 4px;
-  font-size: 13px;
-  opacity: 0.8;
 }
 
 .hero .title {
   font-size: 130px;
   line-height: 1;
-  margin-top: 10px;
+}
+
+.credit {
+  margin: 0 0 10px;
+  font-size: 13px;
+  opacity: 0.8;
 }
 
 .logo {
@@ -183,27 +126,9 @@ h3 {
   to { background-position: -1500px 0; }
 }
 
-.book {
-  padding: 60px 20px;
-  background: #5A4BC9;
-}
-
-.page {
-  max-width: 1000px;
-  margin: 0 auto 50px;
-  padding: 50px 40px 20px;
+section {
+  padding: 70px 20px;
   text-align: center;
-  color: #1E1B4B;
-  background: #FFF9EC;
-  border-left: 14px solid #1E1B4B;
-  border-radius: 6px 16px 16px 6px;
-  box-shadow: 10px 10px 0 #1E1B4B;
-}
-
-.page-num {
-  margin-top: 40px;
-  font-size: 15px;
-  color: #8a86b0;
 }
 
 .intro {
@@ -211,43 +136,47 @@ h3 {
   margin: 15px auto 35px;
 }
 
-.bookmarks {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 12px;
+.make {
+  background: #5A4BC9;
 }
 
-.bookmark {
-  width: 130px;
-  min-height: 330px;
-  padding: 18px 10px 70px;
-  border: 3px solid #1E1B4B;
-  clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 85%, 0 100%);
+.print {
+  background: #2D2A6E;
 }
 
-.bookmark:hover {
-  transform: rotate(-3deg);
+.workshop {
+  background: #FF6B6B;
 }
 
-.hole {
-  display: block;
-  width: 18px;
-  height: 18px;
-  margin: 0 auto 15px;
-  background: #1E1B4B;
-  border-radius: 50%;
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  max-width: 900px;
+  margin: 0 auto;
 }
 
-.bookmark p {
-  margin: 10px 0 0;
+.card {
+  padding: 15px;
+  border: 2px solid rgba(255, 249, 236, 0.5);
+  border-radius: 10px;
+}
+
+.card p {
   font-weight: 600;
+  font-size: 20px;
+  margin: 10px 0 0;
+}
+
+/* guide slides */
+.guide-title {
+  margin-top: 50px;
 }
 
 .guide {
-  max-width: 900px;
-  margin: 0 auto;
-  border: 4px solid #1E1B4B;
+  max-width: 960px;
+  margin: 15px auto 0;
+  border: 4px solid #FFF9EC;
   border-radius: 10px;
   overflow: hidden;
 }
@@ -308,19 +237,18 @@ h3 {
 
 @media (max-width: 750px) {
   .title {
-    font-size: 50px;
+    font-size: 60px;
   }
 
   .hero .title {
     font-size: 80px;
   }
 
-  .shelf,
-  .ribbon-menu {
-    display: none;
+  .grid {
+    grid-template-columns: 1fr 1fr;
   }
 
-  .page {
-    padding: 40px 15px 15px;
+  .nav {
+    display: none;
   }
 }
